@@ -1,0 +1,14 @@
+# HEAD COACH FOOTBALL - NEWS FROM THE STUDIO
+# Goes live at https://slb07.github.io/head-coach-football/news/football.txt (Slb07/head-coach-football repo, news/football.txt).
+# Newest item first. Items are split by a line of ===
+# ID is required: a new ID = players see it once. Keep the words short (about 4-5 lines).
+# Optional: FROM / UNTIL (game version like 1.0.3), EXPIRES (2026-12-31), BUTTON: LABEL | https://link
+# Only letters, numbers and ! " # $ % & + , - . / : ? ' work. {Braces} make words gold.
+
+ID: 2026-12-football-1-0-3
+TITLE: WATCH ANY GAME
+FROM: 1.0.3
+
+THANKS FOR COACHING! NEW THIS UPDATE: {WATCH ANY GAME} - LEAGUE, SCORES, TAP ONE OF THIS WEEK'S GAMES. YOUR OWN {TEAM LOGOS} AND {CUSTOM SCHEDULE} ARE IN THE TEAM EDITOR, AND ITS {?} HAS A FULL IMPORT GUIDE.
+
+GOT AN IDEA? SEND FEEDBACK IS UNDER SETTINGS - MORE.
