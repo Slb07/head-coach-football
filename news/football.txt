@@ -1,4 +1,5 @@
 # HEAD COACH FOOTBALL - NEWS FROM THE STUDIO
+# A NEW ID is also posted to the Discord #announcements channel automatically (GitHub Action, 2026-12-16).
 # Goes live at https://slb07.github.io/head-coach-football/news/football.txt (Slb07/head-coach-football repo, news/football.txt).
 # Newest item first. Items are split by a line of ===
 # ID is required: a new ID = players see it once. Keep the words short (about 4-5 lines).
